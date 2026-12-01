@@ -1,0 +1,6 @@
+{
+  "name": "DISASTER-X AI",
+  "description": "AI-powered aerial disaster assessment, geospatial intelligence, and agentic emergency response command platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
